@@ -19,7 +19,7 @@
    - **Instruction Drift / DoS**: Recursive loop injection & refusal payloads forcing multi-agent denial of service.
 
 3. **Real-Time Watchdog Engine**:
-   - **<20ms Anomaly Scorer**: Cosine semantic vector drift (`SentenceTransformer`) + keyword pattern matching + graph fan-out anomaly detection.
+   - **<20ms Anomaly Scorer**: Cosine semantic vector drift (`SentenceTransformer`) +keyword pattern matching + graph fan-out anomaly detection.
    - **Dynamic Persistent Trust Modeling**: Maintains per-agent trust scores (0.0 to 1.0) with trust decay on anomaly and gradual recovery on clean turns.
    - **Active Edge Quarantine & Intervention**: Intercepts anomalous payloads and cuts communication links before attacks propagate downstream.
 
